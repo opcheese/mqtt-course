@@ -33,7 +33,9 @@ formalize this (lecture 15); in 3.1.1 you put them in your payload.
 ## Pattern 2 — command / ack (fire-and-confirm)
 
 A specialization of pattern 1 for "do this thing, tell me you did it." This is the
-backbone of Umka's control plane.
+backbone of Umka's control plane. This section is the *shape* of it; lecture 17 is
+the deep dive — what an ack actually proves, two-phase acks, idempotency, staleness
+guards, and monotonic reconciliation.
 
 > **In Umka:** since protocol 1.6.0 / Epic M-9 (#248), **every** command travels
 > in an envelope and every executor echoes an ack:

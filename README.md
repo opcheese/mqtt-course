@@ -48,6 +48,7 @@ sense; the labs use a local `mosquitto` and `mosquitto_pub`/`mosquitto_sub`.
 | 14 | [Operating and debugging MQTT](14-operating-and-debugging.md) | Debug a live broker with `mosquitto_sub`, `$SYS`, and Wireshark | Practical + Umka |
 | 15 | [MQTT 5.0 and why we mostly don't use it](15-mqtt-5.md) | Decide whether a v5 feature earns its complexity | **Deep dive** |
 | 16 | [Message storms: accumulation, floods, fragile downstreams](16-message-storms.md) | Spot every storm vector; protect a device that dies under load | Concept + Umka |
+| 17 | [Acknowledgements: delivery vs. outcome](17-acknowledgements.md) | Build a trustworthy command/ack layer; know what an ack really proves | Concept + Umka |
 
 Lecture 16 reads as a practical companion to 12–14 — the payoff of understanding
 sessions (07), retain (06), and QoS (05) is recognizing how each turns into a

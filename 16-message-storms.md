@@ -285,7 +285,8 @@ edge that touches the fragile thing.
 
 ---
 
-Previous: [15 — MQTT 5.0](15-mqtt-5.md) · Back to the [syllabus](README.md)
+Previous: [15 — MQTT 5.0](15-mqtt-5.md) ·
+Next: [17 — Acknowledgements: delivery vs. outcome](17-acknowledgements.md)
 
 *Companion reading: this chapter draws on persistent sessions (07), retained
 messages (06), QoS (05), and the patterns in 13. It's the practical payoff of
