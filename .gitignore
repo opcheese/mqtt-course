@@ -1,0 +1,7 @@
+# Lab runtime artifacts (see appendix B)
+lab/passwd
+lab/mosquitto/
+
+# OS / editor noise
+.DS_Store
+*.swp
